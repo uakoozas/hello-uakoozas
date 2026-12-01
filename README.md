@@ -1,1 +1,1 @@
-# hello-uakoozas
+Hello from Uakoozas — a simple starter repo.
